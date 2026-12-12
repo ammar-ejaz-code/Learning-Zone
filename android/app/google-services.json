@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "2998660834",
+    "project_id": "learning-zone-38eb1",
+    "storage_bucket": "learning-zone-38eb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2998660834:android:2db4e16827ecae3a02f8bb",
+        "android_client_info": {
+          "package_name": "com.ammar.learning_zone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVaKoFo7iJL9E53mRWoQ2DX9k3LiRJ6UU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2998660834:android:4c06ad97368d43e902f8bb",
+        "android_client_info": {
+          "package_name": "com.asad.learning_zone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVaKoFo7iJL9E53mRWoQ2DX9k3LiRJ6UU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
